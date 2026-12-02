@@ -1,0 +1,17 @@
+{
+  "jornada": 1,
+  "cierre": "Sáb 12 oct - 16:00",
+  "partidos": [
+    { "id": "p1", "local": "Atlético Madrid", "escudoLocal": "assets/images/atletico_madrid.png", "visitante": "Real Madrid", "escudoVisitante": "assets/images/real_madrid.png", "golesLocal": 2, "golesVisitante": 1, "jugado": true },
+    { "id": "p2", "local": "FC Barcelona", "escudoLocal": "assets/images/fc_barcelona.png", "visitante": "Villarreal CF", "escudoVisitante": "assets/images/villarreal.png", "golesLocal": 3, "golesVisitante": 0, "jugado": true },
+    { "id": "p3", "local": "Sevilla FC", "escudoLocal": "assets/images/sevilla.png", "visitante": "Real Sociedad", "escudoVisitante": "assets/images/real_sociedad.png", "golesLocal": 1, "golesVisitante": 1, "jugado": true },
+    { "id": "p4", "local": "Betis", "escudoLocal": "assets/images/betis.png", "visitante": "Valencia CF", "escudoVisitante": "assets/images/valencia.png", "golesLocal": 0, "golesVisitante": 0, "jugado": false },
+    { "id": "p5", "local": "Athletic Club", "escudoLocal": "assets/images/athletic_club.png", "visitante": "Celta de Vigo", "escudoVisitante": "assets/images/celta_vigo.png", "golesLocal": 0, "golesVisitante": 0, "jugado": false }
+  ],
+  "clasificacion": [
+    { "nombre": "LUCÍA R.", "puntos": 45 },
+    { "nombre": "PabloDev", "puntos": 41 },
+    { "nombre": "Nerea_K", "puntos": 40 },
+    { "nombre": "Hugo M.", "puntos": 35 }
+  ]
+}

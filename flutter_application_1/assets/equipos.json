@@ -1,0 +1,12 @@
+[
+  { "nombre": "Atlético Madrid", "iniciales": "ATM", "color": "0xFFCB3524" },
+  { "nombre": "Real Madrid", "iniciales": "RMA", "color": "0xFF1A237E" },
+  { "nombre": "FC Barcelona", "iniciales": "FCB", "color": "0xFFA50044" },
+  { "nombre": "Villarreal CF", "iniciales": "VIL", "color": "0xFFF9A825" },
+  { "nombre": "Sevilla FC", "iniciales": "SEV", "color": "0xFFD32F2F" },
+  { "nombre": "Real Sociedad", "iniciales": "RSO", "color": "0xFF0067B1" },
+  { "nombre": "Real Betis", "iniciales": "BET", "color": "0xFF0BB363" },
+  { "nombre": "Valencia CF", "iniciales": "VCF", "color": "0xFF212121" },
+  { "nombre": "Athletic Club", "iniciales": "ATH", "color": "0xFFEE2523" },
+  { "nombre": "Celta de Vigo", "iniciales": "CEL", "color": "0xFF8AC3EE" }
+]
